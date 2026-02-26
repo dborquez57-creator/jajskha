@@ -1,0 +1,4 @@
+function duplicateItem(player, item)
+    local copy = item:Clone()
+    copy.Parent = player.Backpack
+end
